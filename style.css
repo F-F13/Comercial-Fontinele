@@ -62,3 +62,58 @@
     font-size: 18px;
     font-weight: bold;
 }
+
+#pdt{
+    text-decoration: underline;
+}
+
+#section-pdt img{
+    width: 50%;
+    height: 225px;
+    object-fit: cover;
+    border-radius: 8px;
+    align-self: center;
+}
+
+#section-pdt{
+    text-align: center;
+}
+#section-pdt h2{
+    font-weight: bold;
+    padding: 10px;
+}
+
+#section-pdt .card{
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+#section-pdt .preco{
+    color: #f5d020;
+    font-size: 18px;
+    font-weight: bold;
+}
+#home{
+    text-decoration: underline;
+}
+
+.produto {
+    flex: 1 0 18rem; /* Mantém tamanho fixo no card-group */
+}
+
+.card-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px; /* espaçamento entre cards */
+    justify-content: center;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 200px; /* altura fixa para todas as imagens */
+    object-fit: contain; /* mantém proporção da imagem sem cortar */
+    background-color: #fff; /* fundo branco para imagens menores */
+    padding: 5px;
+}
+
+

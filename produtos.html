@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="site.jpeg">
+    <title>Comercial Fontinele</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="cab.png" alt="" id="logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="ul">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="produtos.html" id="pdt">Produtos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Ofertas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Pedidos Online</a>
+                    </li>
+                </ul>
+                <form class="d-flex" action="resultados.html" method="get" role="search">
+                    <input class="form-control me-2" type="search" name="query" placeholder="O que deseja?"
+                        aria-label="Search" />
+                    <button class="btn btn-outline-light" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <section id="section-pdt">
+
+        <h2>Produtos</h2>
+        <div id="filtros" class="mb-4">
+            <button class="btn btn-warning" onclick="filtrar('todos')">Todos</button>
+            <button class="btn btn-warning" onclick="filtrar('alimenticio')">Alimentício</button>
+            <button class="btn btn-warning" onclick="filtrar('bebidas')">Bebidas</button>
+            <button class="btn btn-warning" onclick="filtrar('higiene')">Higiene</button>
+            <button class="btn btn-warning" onclick="filtrar('limpeza')">Limpeza</button>
+        </div>
+        <div class="row produtos">
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="feijão kicaldo.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Feijão Carioca Kicaldo</h5>
+                    <p class="card-text">Sabor e qualidade para sua mesa todos os dias</p>
+                    <p class="preco"> R$5,60 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="farinha de trigo dona benta com fermento.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Farinha de Trigo com Fermento Dona Benta</h5>
+                    <p class="card-text">Qualidade e maciez para suas receitas ficarem perfeitas!</p>
+                    <p class="preco"> R$5,00 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="farinha madioca ideal.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Farinha de Mandioca Ideal</h5>
+                    <p class="card-text">tradição e sabor que fazem toda diferença na sua receita!
+                    </p>
+                    <p class="preco"> R$5,30 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="arroz pb.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Arroz Parborizado Urbano</h5>
+                    <p class="card-text">grãos soltinhos, sabor leve e cozimento perfeito</p>
+                    <p class="preco"> R$4,50 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="açucar.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Açucar cristal</h5>
+                    <p class="card-text">Doçura pura, cristal selecionado</p>
+                    <p class="preco"> R$4,59 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="cafe.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Café em pó Pilão</h5>
+                    <p class="card-text">Sabor encorpado e aroma intenso
+                    </p>
+                    <p class="preco"> R$9,99 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="oleo.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Óleo de soja Soya</h5>
+                    <p class="card-text">Extraido, puro e leve para cozinhar</p>
+                    <p class="preco"> R$7,79 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="macarrão.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Macarrão espaguete Barilla</h5>
+                    <p class="card-text">Massa italiana de alta qualidade</p>
+                    <p class="preco"> R$6,50 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="tomate.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Molho de tomate Elefante</h5>
+                    <p class="card-text">Sabor caseiro e textura cremosa
+                    </p>
+                    <p class="preco"> R$3,50 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="leite.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">leite em pó Ninho</h5>
+                    <p class="card-text">Nutrientes essenciais para a família</p>
+                    <p class="preco"> R$12,99 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="leite uht.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">leite UHT Piracanjuba</h5>
+                    <p class="card-text">Sabor fresco e qualidade garantida</p>
+                    <p class="preco"> R$3,59 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="maizena bdc.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Biscoito Maizena Bauducco</h5>
+                    <p class="card-text">Sabor suave e textura crocante
+                    </p>
+                    <p class="preco"> R$5,99 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="trakinas.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Biscoito Recheado Trakinas</h5>
+                    <p class="card-text">Diversão e sabor em cada mordida</p>
+                    <p class="preco"> R$6,50 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="sal.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Sal refinado Cisne</h5>
+                    <p class="card-text">sal puro e iodado para sua mesa</p>
+                    <p class="preco"> R$1,99 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="farinha de milho.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Farinha de Milho Amarela</h5>
+                    <p class="card-text">Ideal para polenta e cuscuz
+                    </p>
+                    <p class="preco"> R$3,49 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="nescau.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Achocolatado em Pó Nescau</h5>
+                    <p class="card-text">Energia e sabor para o seu dia</p>
+                    <p class="preco"> R$5,79 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto limpeza" style="width: 18rem;">
+                <img src="omo1.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Sabão em Pó OMO</h5>
+                    <p class="card-text">Rende mais e limpa profundamente</p>
+                    <p class="preco"> R$9,99 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto higiene" style="width: 18rem;">
+                <img src="sabo.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Sabonete Lux</h5>
+                    <p class="card-text">Pele macia e perfumada
+                    </p>
+                    <p class="preco"> R$2,49 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4 produto limpeza" style="width: 18rem;">
+                <img src="ype.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Detergente Líquido Ypê</h5>
+                    <p class="card-text">Limpeza eficiente e econômica</p>
+                    <p class="preco"> R$1,89 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto higiene" style="width: 18rem;">
+                <img src="pphigi.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Papel Higiênico Neve 12 rolos</h5>
+                    <p class="card-text">Toque suave e alta absorção</p>
+                    <p class="preco"> R$18,99 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto limpeza" style="width: 18rem;">
+                <img src="aguasani.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Água Sanitária Qboa 1L</h5>
+                    <p class="card-text">Desinfeta e elimina odores
+                    </p>
+                    <p class="preco"> R$3,49 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="oleo de coco.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Óleo de Coco Copra 200ml</h5>
+                    <p class="card-text">Nutritivo e saudável para suas receitas</p>
+                    <p class="preco"> R$9,49 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="gelatina.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Gelatina Dr. Oetker 20g</h5>
+                    <p class="card-text">Diversão e sabor em várias cores</p>
+                    <p class="preco"> R$1,79 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto alimenticio" style="width: 18rem;">
+                <img src="creme de leite.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Creme de Leite Nestlé 200g</h5>
+                    <p class="card-text">Cremoso e ideal para diversas receitas
+                    </p>
+                    <p class="preco"> R$4,99 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4 produto bebidas" style="width: 18rem;">
+                <img src="guarana 350.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Guaraná Antarctica Original 350ml</h5>
+                    <p class="card-text">Sabor autêntico do guaraná brasileiro.</p>
+                    <p class="preco"> R$3,00 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto bebidas" style="width: 18rem;">
+                <img src="guarana 0.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Guaraná Antarctica 0 açucar 350ml</h5>
+                    <p class="card-text">melhor opção 0 açucar.</p>
+                    <p class="preco"> R$3,50 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto bebidas" style="width: 18rem;">
+                <img src="pepsi.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Pepsi Tradicional 350ml</h5>
+                    <p class="card-text">Sabor clássico e refrescante.
+                    </p>
+                    <p class="preco"> R$3,50 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto bebidas" style="width: 18rem;">
+                <img src="pepsi limao.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Pepsi Twist Limão 350ml</h5>
+                    <p class="card-text">Toque cítrico de limão.</p>
+                    <p class="preco"> R$3,60 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto bebidas" style="width: 18rem;">
+                <img src="pepsi black.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Pepsi Black 350ml</h5>
+                    <p class="card-text">Versão sem açúcar.</p>
+                    <p class="preco"> R$3,90 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto bebidas" style="width: 18rem;">
+                <img src="sukita laranja.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Sukita Laranja 350ml</h5>
+                    <p class="card-text">Sabor doce e cítrico.
+                    </p>
+                    <p class="preco"> R$2,80 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4 produto bebidas" style="width: 18rem;">
+                <img src="sukita uva.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Sukita Uva 350ml</h5>
+                    <p class="card-text">Refrigerante de uva com sabor doce e refrescante.</p>
+                    <p class="preco"> R$3,19 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto bebidas" style="width: 18rem;">
+                <img src="h2oo.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">H2OH! Limão 350ml</h5>
+                    <p class="card-text">Água saborizada com limão.</p>
+                    <p class="preco"> R$3,00 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto bebidas" style="width: 18rem;">
+                <img src="limo.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">H2OH! Limoneto 350ml</h5>
+                    <p class="card-text">Mistura de limão com limoneto.
+                    </p>
+                    <p class="preco"> R$3,10 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto bebidas" style="width: 18rem;">
+                <img src="bud.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Budweiser 350ml</h5>
+                    <p class="card-text">Sabor encorpado e refrescante.</p>
+                    <p class="preco"> R$4,19 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto bebidas" style="width: 18rem;">
+                <img src="spaten.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Spaten München 500ml</h5>
+                    <p class="card-text">Cerveja premium alemã, sabor marcante.</p>
+                    <p class="preco"> R$8,99 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+            <div class="col-md-4 produto bebidas" style="width: 18rem;">
+                <img src="stella.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Stella Artois 350ml</h5>
+                    <p class="card-text">Elegante e sabor refinado.
+                    </p>
+                    <p class="preco"> R$5,19 </p>
+                    <a href="#" class="btn btn-warning">Comprar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
